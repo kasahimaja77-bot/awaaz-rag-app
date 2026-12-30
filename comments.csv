@@ -1,0 +1,10 @@
+id,comment,category,severity
+1,Please increase parking near market,Parking,Low
+2,Parking is full every day,Parking,Low
+3,Roads have potholes please repair,Roads,Medium
+4,Street lights not working at night,Street Lights,Medium
+5,Ramp is missing at Library entrance,Wheelchair Access,HIGH
+6,Lift is not working at Hospital,Wheelchair Access,HIGH
+7,No wheelchair ramp at bus stop,Wheelchair Access,HIGH
+8,Wheelchair user cannot enter office,Wheelchair Access,HIGH
+9,Disabled person cannot use public toilet,Wheelchair Access,HIGH
