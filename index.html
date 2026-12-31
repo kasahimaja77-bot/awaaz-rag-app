@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head><title>AWAAZ - PRO</title>
+<style>
+body{font-family:Arial;background:#F2F4F7;margin:0}
+.top{background:#0A2540;color:white;padding:15px 30px;display:flex;justify-content:space-between}
+.card{background:white;border-radius:12px;padding:20px;margin:15px;box-shadow:0 2px 8px #ccc}
+.score{width:110px;height:110px;border-radius:50%;background:#0A2540;color:white;display:flex;align-items:center;justify-content:center;font-size:28px;margin:auto}
+.box{display:flex;gap:15px}
+.small{flex:1;text-align:center}
+.green{color:green}.red{color:red}.orange{color:orange}
+.bar{height:12px;background:#eee;border-radius:6px;overflow:hidden}
+.fill{height:12px}
+button{background:#FFD700;border:none;padding:15px 25px;font-size:18px;border-radius:8px;cursor:pointer;font-weight:bold}
+table{width:100%;border-collapse:collapse} td,th{padding:10px;border-bottom:1px solid #eee;text-align:left}
+</style>
+</head>
+<body>
+<div class="top"><b>AWAAZ - Research Assistant</b><span>No Voice Left Behind</span></div>
+
+<div style="display:flex">
+<div class="card" style="flex:1;text-align:center">
+<h3>Voice Coverage Score</h3>
+<div class="score">98%</div>
+<p>5 FOUND &nbsp; 0 MISSING &nbsp; 1 CRITICAL</p>
+<button onclick="show()">Analyse 200 Comments</button>
+</div>
+
+<div class="card" style="flex:2">
+<h3>Analysis Breakdown</h3>
+<div class="box">
+<div class="small card"><h2 class="green">195</h2><p>FOUND - Voices Heard</p></div>
+<div class="small card"><h2 class="red">0</h2><p>MISSING - Voices Lost</p></div>
+<div class="small card"><h2 class="orange">5</h2><p>CRITICAL - High Impact</p></div>
+</div>
+<p id="result" style="font-weight:bold">Click Analyse to see result...</p>
+</div>
+</div>
+
+<div class="card">
+<h3>Detailed Findings</h3>
+<table>
+<tr><th>Category</th><th>Count</th><th>Status</th><th>Normal AI</th><th>Awaaz AI</th></tr>
+<tr><td>Parking Issue</td><td>120</td><td>FOUND</td><td>✅ Included</td><td>✅ Included</td></tr>
+<tr><td>Roads Repair</td><td>60</td><td>FOUND</td><td>✅ Included</td><td>✅ Included</td></tr>
+<tr><td>Street Lights</td><td>15</td><td>FOUND</td><td>✅ Included</td><td>✅ Included</td></tr>
+<tr><td><b>Wheelchair Access Missing</b></td><td><b>5</b></td><td><b style="color:red">CRITICAL</b></td><td>❌ Missed</td><td>✅ Saved by Awaaz</td></tr>
+</table>
+<br>
+<p>Parking</p><div class="bar"><div class="fill" style="width:60%;background:#0A2540"></div></div>
+<p>Roads</p><div class="bar"><div class="fill" style="width:30%;background:#3B82F6"></div></div>
+<p>Wheelchair - Low Frequency, High Impact</p><div class="bar"><div class="fill" style="width:5%;background:red"></div></div>
+</div>
+
+<script>
+function show(){
+document.getElementById("result").innerHTML="✅ Analysis Complete! Normal AI missed Wheelchair. Awaaz saved it. Frequency is not Importance. Impact Matters!";
+}
+</script>
+</body>
+</html>
